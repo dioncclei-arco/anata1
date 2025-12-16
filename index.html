@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Para Nathaly 💖</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background: linear-gradient(135deg,#ffb6c1,#ffc0cb,#ffd1dc);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+}
+
+.container{
+    background: rgba(255,255,255,0.95);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    width:90%;
+    max-width:450px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.25);
+    z-index:2;
+}
+
+h1{
+    font-size:22px;
+    color:#d63384;
+    margin-bottom:20px;
+}
+
+.msg{
+    margin-top:15px;
+    font-size:18px;
+    color:#c2185b;
+    display:none;
+    animation: pop .6s;
+}
+
+button{
+    margin-top:18px;
+    padding:12px 22px;
+    border:none;
+    border-radius:30px;
+    background:#ff5fa2;
+    color:white;
+    font-size:15px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+    background:#ff2f92;
+}
+
+.final-msg{
+    margin-top:20px;
+    font-size:16px;
+    color:#6a1b9a;
+    display:none;
+    animation: pop .6s;
+}
+
+.hearts span{
+    position:absolute;
+    bottom:-20px;
+    font-size:20px;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float{
+    from{transform:translateY(0);opacity:1;}
+    to{transform:translateY(-100vh);opacity:0;}
+}
+
+@keyframes pop{
+    from{transform:scale(0);opacity:0;}
+    to{transform:scale(1);opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="hearts">
+  <span style="left:10%">💖</span>
+  <span style="left:30%">💗</span>
+  <span style="left:50%">💘</span>
+  <span style="left:70%">💕</span>
+  <span style="left:90%">💞</span>
+</div>
+
+<div class="container">
+
+<h1>Oie Nathaly Figueiredo, aqui é o Dion que mexe com conteúdos da computaria 💻💖</h1>
+
+<button onclick="step1()">acho que você tem que clicar aqui</button>
+
+<div id="m1" class="msg">
+adoro seu sorriso, seu cabelo, seu rosto, adoro você 💕
+<br>
+<button onclick="step2()">clica aqui também bb</button>
+</div>
+
+<div id="m2" class="msg">
+já pensou nós no almoço na minha mãe? kkkkk elite, eu adoraria 😌
+<br>
+<button onclick="step3()">tem mais uma coisa…</button>
+</div>
+
+<div id="m3" class="msg">
+<button onclick="step4()">não seria uma má ideia… 👀</button>
+</div>
+
+<div id="m4" class="msg">
+não seria uma má ideia ser convidado pra almoçar na casa do sogrão não 😏
+<br>
+<button onclick="step5()">clica dnovo</button>
+</div>
+
+<div id="m5" class="msg">
+gosto muito de ti, Nathaly F. 💗
+<br>
+<button onclick="finalStep()">clica aqui também uai</button>
+</div>
+
+<div id="finalText" class="final-msg">
+Quando ela clicar nesse botão, deve ser redirecionada para o meu WhatsApp, com uma mensagem já escrita e pronta para enviar, como se fosse um pedido.<br><br>
+A mensagem que deve aparecer automaticamente no WhatsApp é:<br>
+<strong>“eu sei que você ama sua lavadora de louça kkkkk.”</strong>
+</div>
+
+</div>
+
+<script>
+function step1(){ m1.style.display="block"; }
+function step2(){ m2.style.display="block"; }
+function step3(){ m3.style.display="block"; }
+function step4(){ m4.style.display="block"; }
+function step5(){ m5.style.display="block"; }
+
+function finalStep(){
+    finalText.style.display="block";
+    setTimeout(()=>{
+        window.location.href =
+        "https://wa.me/5511937277505?text=eu%20sei%20que%20você%20ama%20sua%20lavadora%20de%20louça%20kkkkk";
+    },2000);
+}
+</script>
+
+</body>
+</html>
